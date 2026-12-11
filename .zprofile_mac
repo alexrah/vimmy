@@ -23,3 +23,6 @@ export CLAUDE_CODE_AUTO_COMPACT_WINDOW=786432
 
 # ChunkHound Agent Indexer: required to generate embeddings
 export VOYAGE_API_KEY=
+
+# Claude Code with Pro subscription
+export CLAUDE_CODE_OAUTH_TOKEN=
