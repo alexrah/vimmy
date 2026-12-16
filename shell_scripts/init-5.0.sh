@@ -404,6 +404,8 @@ then
     then
       # install best-efforts build made with glibc 2.17
       curl -L -o nvim.appimage https://github.com/neovim/neovim-releases/releases/download/v0.11.3/nvim-linux-x86_64.appimage
+      # latest version 0.12 with new Treesitter & LSP native support
+      # curl -L -o nvim.appimage http://github.com/neovim/neovim-releases/releases/download/v0.12.5/nvim-linux-x86_64.appimage
     elif [[ $os_family == "alpine" ]]
     then
       $PACKAGE_MANAGER $PACKAGE_MANAGER_ARGS neovim
